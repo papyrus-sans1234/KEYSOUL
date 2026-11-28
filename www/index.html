@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100c20">
+    <title>KEYSOUL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+
+        <header>
+            <div class="logo">KEYSOUL</div>
+            <div class="version">VERSION 0.1.0</div>
+        </header>
+
+        <section class="hero">
+            <h1>Take control.</h1>
+            <p>Your keyboard. Your controls. Your rules.</p>
+        </section>
+
+        <section class="panel">
+            <h2>KEY BINDINGS</h2>
+
+            <div class="binding">
+                <span>Movement Up</span>
+                <button data-action="up">↑</button>
+            </div>
+
+            <div class="binding">
+                <span>Movement Down</span>
+                <button data-action="down">↓</button>
+            </div>
+
+            <div class="binding">
+                <span>Movement Left</span>
+                <button data-action="left">←</button>
+            </div>
+
+            <div class="binding">
+                <span>Movement Right</span>
+                <button data-action="right">→</button>
+            </div>
+
+            <div class="binding">
+                <span>Confirm</span>
+                <button data-action="confirm">Z</button>
+            </div>
+
+            <div class="binding">
+                <span>Cancel</span>
+                <button data-action="cancel">X</button>
+            </div>
+
+            <div class="binding">
+                <span>Menu</span>
+                <button data-action="menu">C</button>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>KEYBOARD TEST</h2>
+            <div id="keyDisplay">Press any mapped key...</div>
+            <div id="status">Waiting for input</div>
+        </section>
+
+        <footer>
+            KEYSOUL © 2026
+            <br>
+            Built for freedom of control.
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
