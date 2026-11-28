@@ -1,0 +1,112 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #100c20;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.app {
+    width: min(100% - 32px, 600px);
+    margin: auto;
+    padding: 25px 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.version {
+    color: #9990b5;
+    font-size: 11px;
+}
+
+.hero {
+    margin: 45px 0 30px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    color: #aaa3c1;
+}
+
+.panel {
+    background: #1c1630;
+    border: 1px solid #342750;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.panel h2 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #a78bfa;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.binding {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 13px 0;
+    color: #ded9eb;
+}
+
+.binding button {
+    background: #302447;
+    border: 1px solid #7757aa;
+    color: white;
+    border-radius: 8px;
+    width: 48px;
+    height: 40px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.binding button:active {
+    background: #8055d9;
+}
+
+#keyDisplay {
+    background: #100c20;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #c4a8ff;
+}
+
+#status {
+    text-align: center;
+    margin-top: 12px;
+    color: #aaa3c1;
+    font-size: 12px;
+}
+
+footer {
+    text-align: center;
+    color: #77708d;
+    font-size: 11px;
+    line-height: 2;
+    padding: 20px;
+}
